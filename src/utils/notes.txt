@@ -1,0 +1,11 @@
+/*const rows = ["A", "B", "C"];
+
+  rows.forEach((row) => {
+    for (let i = 1; i <= 1; i++) {
+      slots.push({
+        slotId: `${row}${i}`,
+        sensorId: `Sensor${row}${i}`,
+      });
+    }
+  });
+  for 15 number of slots, you can modify the loop to iterate from 1 to 15 instead of 1 to 1. Here's the updated code:*/
